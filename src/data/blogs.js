@@ -1,6 +1,6 @@
 /**
  * Auto-synced via Notion CMS
- * Last synced: 2026-12-27T07:48:16.359Z
+ * Last synced: 2026-12-27T14:56:24.030Z
  */
 
 export const BLOG_CATEGORIES = [
